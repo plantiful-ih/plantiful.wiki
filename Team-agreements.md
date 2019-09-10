@@ -1,0 +1,6 @@
+- Upload only chunks of code that work on their own, do not upload code that doesn't work.
+- A team member (at least one) must validate each pull request.
+- The same member that validates, does the merge to the develop branch.
+- Every Tuesday and Thursday at 7pm and Saturday at 10am the team will hold a stand up meeting to check upon each other's progress, doubts and ideas.
+- When developing a route, create also its view.
+- When an issue requires changing of a file that is being changed by another member, there must be coordination beforehand to prevent conflicts.
